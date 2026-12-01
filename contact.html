@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://mioqdnethvcamxkyohgx.supabase.co; form-action 'self'; base-uri 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Custom commissions — Annastalgia</title>
+<meta name="description" content="Request a custom commission from Annastalgia.">
+<meta name="theme-color" content="#fdf1f1">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="announce" data-announce hidden></div>
+<header class="header">
+  <div class="wrap header__in">
+    <a class="brand" href="index.html">Anna<span>stalgia</span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="portfolio.html">My Work</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Commissions</a><a href="track.html">Track</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="section">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Custom commissions</p>
+      <h1>Let's make <em>something</em></h1>
+      <p class="lead">Tell me what you're dreaming of — a portrait, a gift, a custom piece of clothing — and I'll reply with timing and a quote.</p>
+      <div class="trio">
+        <div class="tile"><div class="tile__num">1</div><h3>Share your idea</h3><p>Send the form with as much detail as you like.</p></div>
+        <div class="tile"><div class="tile__num">2</div><h3>Get a quote</h3><p>I'll reply with price, timing and any questions.</p></div>
+        <div class="tile"><div class="tile__num">3</div><h3>I get to work</h3><p>You'll see progress before the final piece ships.</p></div>
+      </div>
+    </div>
+    <div>
+      <div class="notice" data-commission-notice aria-live="polite">
+        <span class="pill" data-commission-pill>Commissions</span>
+        <p data-commission-text>Checking commission status…</p>
+        <p class="fine" data-email-wrap hidden>You can also email <a data-email href="contact.html">me</a>.</p>
+      </div>
+      <noscript><p class="note">Please turn on JavaScript to use the commission form.</p></noscript>
+      <form class="form" data-commission-form hidden>
+        <div class="form__row">
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+        </div>
+        <div class="form__row">
+          <div class="field"><label for="f-type">What would you like?</label>
+            <select id="f-type" name="type" required>
+              <option value="">Choose one…</option><option>Painting</option><option>Drawing</option><option>Clothing</option><option>Something else</option>
+            </select></div>
+          <div class="field"><label for="f-budget">Budget (optional)</label>
+            <select id="f-budget" name="budget">
+              <option value="">Not sure yet</option><option>Under $50</option><option>$50 – $150</option><option>$150 – $300</option><option>$300+</option>
+            </select></div>
+        </div>
+        <div class="field"><label for="f-details">Tell me about your idea</label><textarea id="f-details" name="details" maxlength="3000" required></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="f-web">Leave this empty</label><input id="f-web" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn--wide" type="submit">Send request</button>
+        <p class="form__status" data-form-status role="status"></p>
+        <p class="fine">Your details are only used to reply to your request.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__in">
+      <div>
+        <a class="brand" href="index.html">Anna<span>stalgia</span></a>
+        <p>Original art, clothing, and keepsakes.</p>
+      </div>
+      <ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="portfolio.html">My Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Commissions</a></li>
+        <li><a href="track.html">Track an order</a></li>
+        <li><a href="policies.html">Policies</a></li>
+        <li data-email-wrap hidden><a data-email href="contact.html">Email</a></li>
+        <li data-instagram-wrap hidden><a data-instagram href="contact.html">Instagram</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">© <span data-year>2026</span> Annastalgia. All artwork is the property of the artist. Payments are handled securely by Stripe and PayPal.</p>
+  </div>
+</footer>
+</body>
+</html>

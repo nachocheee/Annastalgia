@@ -1,0 +1,19 @@
+# Edge Function settings. JWT checking by the gateway is off because:
+#  - commission-request and track are public (they do their own origin + rate-limit checks),
+#  - the two webhooks are called by Stripe/PayPal (they verify signatures),
+#  - admin-action verifies the admin's token, two-factor level and admin list itself.
+
+[functions.commission-request]
+verify_jwt = false
+
+[functions.track]
+verify_jwt = false
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.paypal-webhook]
+verify_jwt = false
+
+[functions.admin-action]
+verify_jwt = false

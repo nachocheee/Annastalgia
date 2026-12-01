@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://mioqdnethvcamxkyohgx.supabase.co; form-action 'self'; base-uri 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Track an order — Annastalgia</title>
+<meta name="description" content="Check the status of an Annastalgia order or commission.">
+<meta name="theme-color" content="#fdf1f1">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="announce" data-announce hidden></div>
+<header class="header">
+  <div class="wrap header__in">
+    <a class="brand" href="index.html">Anna<span>stalgia</span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="portfolio.html">My Work</a><a href="about.html">About</a><a href="contact.html">Commissions</a><a href="track.html" aria-current="page">Track</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="section">
+  <div class="wrap narrow">
+    <div class="center">
+      <p class="eyebrow">Orders &amp; commissions</p>
+      <h1>Track your <em>piece</em></h1>
+      <p class="lead">Enter the private code from your confirmation email to see where your order or commission stands.</p>
+    </div>
+    <form class="form track" data-track-form>
+      <div class="field"><label for="t-code">Tracking code</label>
+        <input id="t-code" name="code" type="text" inputmode="latin" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40" placeholder="ANNA-XXXX-XXXX-XXXX-XXXX" required></div>
+      <button class="btn btn--wide" type="submit">Check status</button>
+      <p class="form__status" data-track-status role="status"></p>
+    </form>
+    <div class="result" data-track-result hidden aria-live="polite">
+      <p class="eyebrow" data-t-type></p>
+      <h2 data-t-title></h2>
+      <ol class="steps" data-t-steps></ol>
+      <p data-t-state></p>
+      <p data-t-note></p>
+      <p class="fine" data-t-updated></p>
+      <p data-t-ship-wrap hidden><a class="btn btn--ghost" data-t-ship href="track.html">Track the package</a></p>
+    </div>
+    <p class="fine center">No account needed. Your code only shows progress — never your name, address or payment details. <span data-email-wrap hidden>Lost your code? Email <a data-email href="contact.html">me</a>.</span></p>
+    <noscript><p class="note">Please turn on JavaScript to check a tracking code.</p></noscript>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__in">
+      <div>
+        <a class="brand" href="index.html">Anna<span>stalgia</span></a>
+        <p>Original art, clothing, and keepsakes.</p>
+      </div>
+      <ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="portfolio.html">My Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Commissions</a></li>
+        <li><a href="track.html">Track an order</a></li>
+        <li><a href="policies.html">Policies</a></li>
+        <li data-email-wrap hidden><a data-email href="contact.html">Email</a></li>
+        <li data-instagram-wrap hidden><a data-instagram href="contact.html">Instagram</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">© <span data-year>2026</span> Annastalgia. All artwork is the property of the artist. Payments are handled securely by Stripe and PayPal.</p>
+  </div>
+</footer>
+</body>
+</html>

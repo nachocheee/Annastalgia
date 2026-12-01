@@ -1,0 +1,27 @@
+{
+  "announcement": {
+    "show": true,
+    "text": "Welcome to Annastalgia — new pieces are added often."
+  },
+  "commissions": {
+    "open": true,
+    "openNotice": "Commissions are open! Tell me about your idea below and I'll reply within a few days.",
+    "closedNotice": "Commissions are closed right now while I catch up on current pieces. Please check back soon."
+  },
+  "contact": {
+    "email": "requests@annastalgia.com",
+    "formEndpoint": "",
+    "instagram": ""
+  },
+  "about": {
+    "heading": "Art with a soft spot for memories",
+    "paragraphs": [
+      "Annastalgia is art for people who keep things: the ticket stub, the pressed flower, the photo on the fridge. Every piece is made to feel a little like a favorite memory.",
+      "The collection moves between paint, pencil and fabric — original paintings and drawings for your walls, and wearable art you can take out the door.",
+      "DRAFT: replace this paragraph with your own story — where you're from, how you started, and what inspires your work."
+    ],
+    "quote": "",
+    "image": "assets/img/about.svg",
+    "imageAlt": "Placeholder illustration for the artist portrait"
+  }
+}

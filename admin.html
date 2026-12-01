@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://mioqdnethvcamxkyohgx.supabase.co; form-action 'self'; base-uri 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Admin — Annastalgia</title>
+<meta name="description" content="Admin.">
+<meta name="theme-color" content="#fdf1f1">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<meta name="robots" content="noindex, nofollow">
+<script src="assets/js/vendor/supabase.js" defer></script>
+<script src="assets/js/admin.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="announce" data-announce hidden></div>
+<header class="header">
+  <div class="wrap header__in">
+    <a class="brand" href="index.html">Anna<span>stalgia</span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="portfolio.html">My Work</a><a href="about.html">About</a><a href="contact.html">Commissions</a><a href="track.html">Track</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="section">
+  <div class="wrap" data-admin>
+    <p class="eyebrow">Admin</p>
+    <h1>Studio <em>desk</em></h1>
+    <p class="form__status" data-admin-status role="status"></p>
+    <form class="form narrow" data-login hidden>
+      <div class="field"><label for="l-email">Admin email</label><input id="l-email" name="email" type="email" autocomplete="username" maxlength="254" required></div>
+      <div class="field"><label for="l-pass">Password</label><input id="l-pass" name="password" type="password" autocomplete="current-password" maxlength="200" required></div>
+      <button class="btn btn--wide" type="submit">Sign in</button>
+    </form>
+    <div class="notice narrow" data-enroll hidden>
+      <strong>Authenticator setup key</strong>
+      <p class="pre code" data-enroll-secret></p>
+      <p class="fine">In your authenticator app choose "enter a setup key" (time-based), paste this key, then type the 6-digit code below. You only do this once.</p>
+    </div>
+    <form class="form narrow" data-mfa hidden>
+      <div class="field"><label for="l-code">6-digit code</label><input id="l-code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="7" required></div>
+      <button class="btn btn--wide" type="submit">Verify</button>
+    </form>
+    <div data-app hidden>
+      <div class="admin-bar"><div class="filters" data-tabs role="group" aria-label="Admin sections"></div><button class="btn btn--ghost" type="button" data-signout>Sign out</button></div>
+      <div class="apanel" data-panel aria-live="polite"></div>
+    </div>
+    <noscript><p class="note">The admin view needs JavaScript.</p></noscript>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__in">
+      <div>
+        <a class="brand" href="index.html">Anna<span>stalgia</span></a>
+        <p>Original art, clothing, and keepsakes.</p>
+      </div>
+      <ul>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="portfolio.html">My Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Commissions</a></li>
+        <li><a href="track.html">Track an order</a></li>
+        <li><a href="policies.html">Policies</a></li>
+        <li data-email-wrap hidden><a data-email href="contact.html">Email</a></li>
+        <li data-instagram-wrap hidden><a data-instagram href="contact.html">Instagram</a></li>
+      </ul>
+    </div>
+    <p class="footer__copy">© <span data-year>2026</span> Annastalgia. All artwork is the property of the artist. Payments are handled securely by Stripe and PayPal.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+-- Optional: sample products so the shop is not empty on first run. Delete them later in the admin view.
+insert into public.products (id, title, category, price_cents, image, alt, description, details, status, featured, sort) values
+  ('peony-study', 'Peony Study (sample)', 'Paintings', 18000, 'assets/img/sample-1.svg', 'Sample artwork: soft pink abstract shapes', 'Sample listing. Replace this text with your own description of the piece.', 'Acrylic on canvas · 12 × 16 in', 'available', true, 10),
+  ('sunday-window', 'Sunday Window (sample)', 'Drawings', 6500, 'assets/img/sample-2.svg', 'Sample artwork: tan and cream abstract shapes', 'Sample listing. Replace this text with your own description of the piece.', 'Graphite on paper · 9 × 12 in', 'available', true, 20),
+  ('cloud-tee', 'Cloud Tee (sample)', 'Clothing', 3200, 'assets/img/sample-3.svg', 'Sample artwork: pale lilac abstract shapes', 'Sample listing. Replace this text with your own description of the piece.', '100% cotton · sizes S–XL', 'available', true, 30),
+  ('morning-tea', 'Morning Tea (sample)', 'Paintings', 24000, 'assets/img/sample-4.svg', 'Sample artwork: sage and blush abstract shapes', 'Sample listing showing how a sold piece appears.', 'Watercolor on paper · 11 × 14 in', 'sold', false, 40),
+  ('shell-print', 'Shell Print (sample)', 'Prints', 2400, 'assets/img/sample-5.svg', 'Sample artwork: peach abstract shapes', 'Sample listing. Replace this text with your own description of the piece.', 'Giclée print · 8 × 10 in', 'available', true, 50),
+  ('daisy-tote', 'Daisy Tote (sample)', 'Clothing', 2200, 'assets/img/sample-6.svg', 'Sample artwork: cream and rose abstract shapes', 'Sample listing. Replace this text with your own description of the piece.', 'Canvas tote · 15 × 16 in', 'available', false, 60)
+on conflict (id) do nothing;
